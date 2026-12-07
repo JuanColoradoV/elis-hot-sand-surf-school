@@ -27,11 +27,13 @@
 <meta name="twitter:description" content="Learn to surf in Playa Grande & Playa Tamarindo, Costa Rica. All levels welcome." />
 <meta name="twitter:image" content="https://hotsandsurfschool.com/assets/img/hero-surf.jpg" />
 
+<link rel="preload" as="image" type="image/webp" href="assets/img/hero-surf-1584.webp" imagesrcset="assets/img/hero-surf-480.webp 480w, assets/img/hero-surf-800.webp 800w, assets/img/hero-surf-1200.webp 1200w, assets/img/hero-surf-1584.webp 1584w" imagesizes="max(100vw, 235.72svh)" fetchpriority="high" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="preload" as="style" id="fontStyles" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
 
-<link rel="stylesheet" href="css/styles.css?v=20260725" />
+<link rel="stylesheet" href="css/styles.css?v=20261207" />
 <link rel="icon" type="image/png" href="assets/logo-emblem-128.png" />
 <link rel="apple-touch-icon" href="assets/logo-emblem-128.png" />
 <link rel="manifest" href="manifest.json" />
@@ -71,8 +73,8 @@
 <header class="site-header" id="header">
   <div class="wrap header-inner">
     <a href="#top" class="brand" aria-label="Eli's Hot Sand Surf School, home">
-      <img class="brand-emblem" src="assets/logo-emblem.png" alt="" width="48" height="48" />
-      <img class="brand-lockup" src="assets/logo-full.png" alt="Eli's Hot Sand Surf School" />
+      <img class="brand-emblem" src="assets/logo-emblem-128.webp" alt="" width="48" height="48" />
+      <img class="brand-lockup" src="assets/logo-full-480.webp" alt="Eli's Hot Sand Surf School" width="1656" height="462" srcset="assets/logo-full-240.webp 240w, assets/logo-full-480.webp 480w" sizes="158px" />
     </a>
 
     <nav class="nav" id="nav" aria-label="Primary">
@@ -103,33 +105,33 @@
 <!-- ============ HERO ============ -->
 <section class="hero" id="hero">
   <div class="hero-media">
-    <img src="assets/img/hero-surf.jpg" alt="A surfer carving a clean green wave at Playa Grande, Costa Rica" fetchpriority="high" />
+    <img src="assets/img/hero-surf-1584.webp" srcset="assets/img/hero-surf-480.webp 480w, assets/img/hero-surf-800.webp 800w, assets/img/hero-surf-1200.webp 1200w, assets/img/hero-surf-1584.webp 1584w" sizes="max(100vw, 235.72svh)" width="1584" height="672" alt="A surfer carving a clean green wave at Playa Grande, Costa Rica" fetchpriority="high" />
     <div class="hero-scrim"></div>
   </div>
 
   <div class="wrap hero-content">
-    <p class="eyebrow reveal" data-en="Playa Grande &amp; Playa Tamarindo · Guanacaste, Costa Rica"
+    <p class="eyebrow" data-en="Playa Grande &amp; Playa Tamarindo · Guanacaste, Costa Rica"
        data-es="Playa Grande y Playa Tamarindo · Guanacaste, Costa Rica">
        Playa Grande &amp; Playa Tamarindo · Guanacaste, Costa Rica</p>
 
     <h1 class="hero-title">
-      <span class="reveal" style="--d:.05s" data-en="Learn to surf on the" data-es="Aprende a surfear en la">Learn to surf on the</span>
-      <span class="reveal hot" style="--d:.15s" data-en="hot sand" data-es="arena caliente">hot sand</span>
-      <span class="reveal" style="--d:.25s" data-en="of Costa Rica." data-es="de Costa Rica.">of Costa Rica.</span>
+      <span data-en="Learn to surf on the" data-es="Aprende a surfear en la">Learn to surf on the</span>
+      <span class="hot" data-en="hot sand" data-es="arena caliente">hot sand</span>
+      <span data-en="of Costa Rica." data-es="de Costa Rica.">of Costa Rica.</span>
     </h1>
 
-    <p class="hero-sub reveal" style="--d:.35s"
+    <p class="hero-sub"
        data-en="Private and small-group lessons with Eli: warm water, friendly waves, and the best sunsets in Guanacaste. First-timers welcome."
        data-es="Clases privadas y en grupos pequeños con Eli: agua tibia, olas amables y los mejores atardeceres de Guanacaste. Principiantes bienvenidos.">
        Private and small-group lessons with Eli: warm water, friendly waves, and the best sunsets in Guanacaste. First-timers welcome.</p>
 
-    <div class="hero-cta reveal" style="--d:.45s">
+    <div class="hero-cta">
       <a class="btn btn-wa btn-lg" href="https://wa.me/50688007880?text=Hi%20Eli!%20I'd%20like%20to%20book%20a%20surf%20lesson." target="_blank" rel="noopener"
          data-en="Book on WhatsApp" data-es="Reservar por WhatsApp">Book on WhatsApp</a>
       <a class="btn btn-ghost btn-lg" href="#lessons" data-en="See lessons &amp; prices" data-es="Ver clases y precios">See lessons &amp; prices</a>
     </div>
 
-    <div class="hero-rating reveal" style="--d:.55s">
+    <div class="hero-rating">
       <span class="stars" aria-hidden="true">★★★★★</span>
       <span data-en="Rated <strong>5.0</strong> on Google" data-es="Calificación <strong>5.0</strong> en Google">Rated <strong>5.0</strong> on Google</span>
     </div>
@@ -259,8 +261,8 @@
 <section class="section about" id="about">
   <div class="wrap about-grid">
     <div class="about-media">
-      <img class="about-img-1 reveal" src="assets/img/extra-5.jpg" alt="Eli cross-stepping on a longboard along a clean Costa Rica wave" loading="lazy" />
-      <img class="about-img-2 reveal" style="--d:.15s" src="assets/img/extra-1.jpg" alt="Blood-orange sunset over sailboats in Tamarindo bay" loading="lazy" />
+      <img class="about-img-1 reveal" src="assets/img/extra-5-1280.webp" srcset="assets/img/extra-5-480.webp 480w, assets/img/extra-5-800.webp 800w, assets/img/extra-5-1200.webp 1200w, assets/img/extra-5-1280.webp 1280w" sizes="(max-width: 980px) min(77.28vw, 403.2px), min(38vw, 470px)" width="1280" height="853" alt="Eli cross-stepping on a longboard along a clean Costa Rica wave" loading="lazy" decoding="async" />
+      <img class="about-img-2 reveal" style="--d:.15s" src="assets/img/extra-1-960.webp" srcset="assets/img/extra-1-480.webp 480w, assets/img/extra-1-800.webp 800w, assets/img/extra-1-960.webp 960w" sizes="(max-width: 980px) min(44.16vw, 230.4px), min(22vw, 270px)" width="960" height="1280" alt="Blood-orange sunset over sailboats in Tamarindo bay" loading="lazy" decoding="async" />
     </div>
     <div class="about-text">
       <p class="kicker" data-en="Meet your instructor" data-es="Conoce a tu instructor">Meet your instructor</p>
@@ -341,35 +343,35 @@
   </div>
   <div class="gallery-grid">
     <figure class="g-item g-tall">
-      <img src="assets/img/group-lesson.jpg" alt="Group surf lesson gathering on the beach at golden hour" loading="lazy" />
+      <img src="assets/img/group-lesson-1600.webp" srcset="assets/img/group-lesson-480.webp 480w, assets/img/group-lesson-800.webp 800w, assets/img/group-lesson-1200.webp 1200w, assets/img/group-lesson-1600.webp 1600w" sizes="(max-width: 420px) 96vw, (max-width: 980px) calc(48vw - 8px), min(24vw - 12px, 323px)" width="1600" height="1200" alt="Group surf lesson gathering on the beach at golden hour" loading="lazy" decoding="async" />
       <figcaption data-en="Beach briefing at golden hour" data-es="Charla en la playa al atardecer">Beach briefing at golden hour</figcaption>
     </figure>
     <figure class="g-item">
-      <img src="assets/img/popup-practice.jpg" alt="Students practicing pop-ups on soft-top boards on the sand" loading="lazy" />
+      <img src="assets/img/popup-practice-1280.webp" srcset="assets/img/popup-practice-480.webp 480w, assets/img/popup-practice-800.webp 800w, assets/img/popup-practice-1200.webp 1200w, assets/img/popup-practice-1280.webp 1280w" sizes="(max-width: 420px) 96vw, (max-width: 980px) calc(48vw - 8px), min(24vw - 12px, 323px)" width="1280" height="960" alt="Students practicing pop-ups on soft-top boards on the sand" loading="lazy" decoding="async" />
       <figcaption data-en="Pop-up practice on the sand" data-es="Practicando el pop-up en la arena">Pop-up practice on the sand</figcaption>
     </figure>
     <figure class="g-item">
-      <img src="assets/img/extra-4.jpg" alt="Eli longboarding a small clean wave" loading="lazy" />
+      <img src="assets/img/extra-4-1280.webp" srcset="assets/img/extra-4-480.webp 480w, assets/img/extra-4-800.webp 800w, assets/img/extra-4-1200.webp 1200w, assets/img/extra-4-1280.webp 1280w" sizes="(max-width: 420px) 96vw, (max-width: 980px) calc(48vw - 8px), min(24vw - 12px, 323px)" width="1280" height="853" alt="Eli longboarding a small clean wave" loading="lazy" decoding="async" />
       <figcaption data-en="Eli, on a clean one" data-es="Eli, en una ola limpia">Eli, on a clean one</figcaption>
     </figure>
     <figure class="g-item g-wide">
-      <img src="assets/img/sunset-boats.jpg" alt="Sunset over sailboats at Playa Tamarindo" loading="lazy" />
+      <img src="assets/img/sunset-boats-1024.webp" srcset="assets/img/sunset-boats-480.webp 480w, assets/img/sunset-boats-800.webp 800w, assets/img/sunset-boats-1024.webp 1024w" sizes="(max-width: 420px) 96vw, (max-width: 980px) 96vw, min(48vw - 8px, 662px)" width="1024" height="768" alt="Sunset over sailboats at Playa Tamarindo" loading="lazy" decoding="async" />
       <figcaption data-en="Sunset over Tamarindo bay" data-es="Atardecer en la bahía de Tamarindo">Sunset over Tamarindo bay</figcaption>
     </figure>
     <figure class="g-item">
-      <img src="assets/img/paddle-practice.jpg" alt="Students lying on boards practicing paddling on the beach" loading="lazy" />
+      <img src="assets/img/paddle-practice-1280.webp" srcset="assets/img/paddle-practice-480.webp 480w, assets/img/paddle-practice-800.webp 800w, assets/img/paddle-practice-1200.webp 1200w, assets/img/paddle-practice-1280.webp 1280w" sizes="(max-width: 420px) 96vw, (max-width: 980px) calc(48vw - 8px), min(24vw - 12px, 323px)" width="1280" height="960" alt="Students lying on boards practicing paddling on the beach" loading="lazy" decoding="async" />
       <figcaption data-en="Paddle drills before we head out" data-es="Práctica de remada antes de entrar">Paddle drills before we head out</figcaption>
     </figure>
     <figure class="g-item g-tall">
-      <img src="assets/img/beach-tree.jpg" alt="Looking out to the ocean from under a beach almond tree" loading="lazy" />
+      <img src="assets/img/beach-tree-960.webp" srcset="assets/img/beach-tree-480.webp 480w, assets/img/beach-tree-800.webp 800w, assets/img/beach-tree-960.webp 960w" sizes="(max-width: 420px) 96vw, (max-width: 980px) calc(48vw - 8px), min(24vw - 12px, 323px)" width="960" height="1280" alt="Looking out to the ocean from under a beach almond tree" loading="lazy" decoding="async" />
       <figcaption data-en="Shade between sets" data-es="Sombra entre series">Shade between sets</figcaption>
     </figure>
     <figure class="g-item">
-      <img src="assets/img/beach-palms.jpg" alt="Palm-lined beach with blue sky at Tamarindo" loading="lazy" />
+      <img src="assets/img/beach-palms-1280.webp" srcset="assets/img/beach-palms-480.webp 480w, assets/img/beach-palms-800.webp 800w, assets/img/beach-palms-1200.webp 1200w, assets/img/beach-palms-1280.webp 1280w" sizes="(max-width: 420px) 96vw, (max-width: 980px) calc(48vw - 8px), min(24vw - 12px, 323px)" width="1280" height="960" alt="Palm-lined beach with blue sky at Tamarindo" loading="lazy" decoding="async" />
       <figcaption data-en="Palms &amp; blue sky, Playa Grande" data-es="Palmeras y cielo azul, Playa Grande">Palms &amp; blue sky, Playa Grande</figcaption>
     </figure>
     <figure class="g-item">
-      <img src="assets/img/lesson-beach.jpg" alt="Surf lesson group on Playa Grande" loading="lazy" />
+      <img src="assets/img/lesson-beach-1280.webp" srcset="assets/img/lesson-beach-480.webp 480w, assets/img/lesson-beach-800.webp 800w, assets/img/lesson-beach-1200.webp 1200w, assets/img/lesson-beach-1280.webp 1280w" sizes="(max-width: 420px) 96vw, (max-width: 980px) calc(48vw - 8px), min(24vw - 12px, 323px)" width="1280" height="960" alt="Surf lesson group on Playa Grande" loading="lazy" decoding="async" />
       <figcaption data-en="Crew ready to surf" data-es="Grupo listo para surfear">Crew ready to surf</figcaption>
     </figure>
   </div>
@@ -410,7 +412,7 @@
 
 <!-- ============ CTA BAND ============ -->
 <section class="cta-band">
-  <img class="cta-bg" src="assets/img/cta-sunset.jpg" alt="" aria-hidden="true" />
+  <img class="cta-bg" src="assets/img/cta-sunset-896.webp" srcset="assets/img/cta-sunset-480.webp 480w, assets/img/cta-sunset-800.webp 800w, assets/img/cta-sunset-896.webp 896w" sizes="100vw" width="896" height="1195" alt="" aria-hidden="true" loading="lazy" decoding="async" />
   <div class="cta-scrim"></div>
 
   <svg class="brand-seal" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
@@ -556,7 +558,7 @@
   <div class="wrap footer-inner">
     <div class="footer-brand">
       <a href="#top" class="brand brand-footer">
-        <img class="brand-emblem" src="assets/logo-emblem.png" alt="" width="52" height="52" />
+        <img class="brand-emblem" src="assets/logo-emblem-128.webp" alt="" width="52" height="52" loading="lazy" />
         <span class="brand-text">
           <span class="brand-name">Eli's <em>Hot Sand</em></span>
           <span class="brand-tag">Surf School</span>
@@ -597,6 +599,6 @@
   </a>
 </div>
 
-<script src="js/script.js?v=20260725"></script>
+<script src="js/script.js?v=20261207" defer></script>
 </body>
 </html>

@@ -4,6 +4,11 @@
 (function () {
   "use strict";
 
+  /* Font CSS is fetched early without blocking the first paint. The URL keeps
+     display=swap; noscript provides the stylesheet when JavaScript is off. */
+  var fontStyles = document.getElementById("fontStyles");
+  if (fontStyles) fontStyles.rel = "stylesheet";
+
   /* ---- header scroll state ---- */
   var header = document.getElementById("header");
   var onScroll = function () {
@@ -105,7 +110,7 @@
     toggleTop();
     window.addEventListener("scroll", toggleTop, { passive: true });
     toTop.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     });
   }
 
@@ -157,13 +162,21 @@
       if (connected) loadCal(calLink); else showCalFallback();
     };
 
-    if ("IntersectionObserver" in window) {
-      var calIO = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { if (e.isIntersecting) { calIO.disconnect(); startCal(); } });
-      }, { rootMargin: "300px" });
-      calIO.observe(calEl);
+    var watchCal = function () {
+      if ("IntersectionObserver" in window) {
+        var calIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) { if (e.isIntersecting) { calIO.disconnect(); startCal(); } });
+        }, { rootMargin: "300px" });
+        calIO.observe(calEl);
+      } else {
+        startCal();
+      }
+    };
+    // Even a cold #book visit waits until critical page resources have loaded.
+    if (document.readyState === "complete") {
+      watchCal();
     } else {
-      startCal();
+      window.addEventListener("load", watchCal, { once: true });
     }
   }
 
