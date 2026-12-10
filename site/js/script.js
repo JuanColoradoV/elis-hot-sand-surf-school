@@ -150,7 +150,7 @@
           ? "La reserva en línea se está activando. Por ahora, reserva al instante por WhatsApp y te confirmamos el horario."
           : "Online booking is being switched on. For now, book instantly on WhatsApp and we'll confirm your time.") +
         '</p>' +
-        '<a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/50688007880?text=Hi%20Eli!%20I\'d%20like%20to%20book%20a%20surf%20lesson.">' +
+        '<a class="btn btn-wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/50688007880?text=Hi%20Eli!%20I\'d%20like%20to%20book%20a%20surf%20lesson.">' +
         (es ? "Reservar por WhatsApp" : "Book on WhatsApp") + '</a>' +
         '</div>';
     };
@@ -297,7 +297,7 @@
           "\nEmail: " + gv("#email") +
           (gv("#dates") ? "\nDates: " + gv("#dates") : "") +
           (gv("#message") ? "\nMessage: " + gv("#message") : "");
-        window.open("https://wa.me/50688007880?text=" + encodeURIComponent(wa), "_blank", "noopener");
+        window.open("https://wa.me/50688007880?text=" + encodeURIComponent(wa), "_blank", "noopener,noreferrer");
         form.classList.add("is-sent");
         successEl.hidden = false;
         successEl.focus();
